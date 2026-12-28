@@ -1,3 +1,4 @@
+- 2026-12-28: docs: clarified the quick start after user feedback
 ## v0.3.0 - 2026-12-21
 - Stability release: minor fixes and README improvements.
 - 2026-12-14: docs: clarified the quick start after user feedback
